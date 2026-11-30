@@ -99,7 +99,7 @@
     </ul>
     <p class="meta">Itération 2 · fiabilisation</p>
     <ul>
-      <li>Stockage des mots de passe : remplacement de <code>crypt</code> et d’un sel fixe par <code>password_hash</code> et <code>password_verify</code>. <span class="todo">[Précise comment tu as traité les comptes existants.]</span></li>
+      <li>Stockage des mots de passe : remplacement de <code>crypt</code> et d’un sel fixe par <code>password_hash</code> et <code>password_verify</code>.</li>
       <li>Sécurisation de la connexion : requêtes préparées PDO pour traiter les saisies comme des valeurs et éviter l’injection SQL.</li>
       <li>Recherche sans résultat : message clair qui distingue une absence de résultat d’une erreur, avec critères conservés et possibilité de réinitialiser.</li>
     </ul>
@@ -109,7 +109,6 @@
       <li>Sélection de plusieurs types de cuisine dans la recherche.</li>
       <li>Répertoire des types de cuisine avec le nombre de restaurants associés et un lien vers ces restaurants.</li>
     </ul>
-    <p><span class="todo">[Complète la liste si tu as fait d’autres tickets, ajoute le nom de tes coéquipiers et 2 ou 3 captures d’écran.]</span></p>
     <details>
       <summary>Compétences du référentiel travaillées</summary>
       <ul>
@@ -146,7 +145,6 @@
       <li>Boîtes de dialogue d’ajout et de suppression d’un salarié, reliées aux requêtes SQL d’insertion et de suppression.</li>
       <li>Classes de test pour la connexion, les DAO et les objets métier, et un bouchon pour tester la vue sans base de données.</li>
     </ol>
-    <p><span class="todo">[Ajoute 2 ou 3 captures d’écran de l’application et le lien vers ton dépôt GitLab.]</span></p>
     <details>
       <summary>Compétences du référentiel travaillées</summary>
       <ul>
@@ -268,11 +266,6 @@
   <div class="panel">
     <h3>Comment ça fonctionne</h3>
     <p>L’utilisateur colle son <code>package.json</code> dans le formulaire. Le serveur lit la liste des dépendances, interroge le registre npm pour chacune afin d’obtenir sa version et sa licence, puis associe la licence à un fichier de référence de 27 licences avec un niveau de risque et un résumé des droits et obligations. Si le contenu n’est pas un JSON valide, le serveur renvoie un message d’erreur clair.</p>
-    <p><span class="todo">[Ajoute une capture d’écran du formulaire et du résultat. Demande d’abord l’accord de ton tuteur avant de publier le code.]</span></p>
-  </div>
-  <div class="panel">
-    <h3>Bilan</h3>
-    <p><span class="todo">[Difficultés rencontrées, solutions trouvées, ce que le stage t’a appris, ce que tu referais autrement.]</span></p>
   </div>
 </section>
 
@@ -304,7 +297,6 @@
       <li><strong>Des risques sous-estimés :</strong> le code généré fonctionne mais manque souvent de rigueur architecturale, ce qui crée de la dette technique. 66 % des développeurs jugent difficile d’obtenir un résultat « presque correct » sans corrections manuelles importantes.</li>
     </ul>
     <p><strong>Lien avec ma problématique :</strong> l’IA transforme le quotidien du développeur, mais le rôle humain reste central pour la qualité et la sécurité du logiciel.</p>
-    <p><strong>Mon avis :</strong> <span class="todo">[ton analyse personnelle, par exemple à partir de ton stage]</span></p>
   </div>
 
   <div class="panel">
@@ -324,7 +316,6 @@
     <p>Selon une enquête citée dans le communiqué, 71 % des responsables IT européens estiment que l’IA a rendu le développement plus rapide, mais 34 % passent au moins une heure à vérifier le code. Les entreprises comptent surtout le coût des outils. Les coûts les plus souvent oubliés dans le calcul du retour sur investissement sont la revue de code par les développeurs (49 %) puis la correction du code (43 %), et ils tendent à augmenter.</p>
     <p><strong>Lien avec ma problématique :</strong> le temps gagné pour écrire le code se déplace vers la relecture et la vérification. Le développeur devient davantage le garant de la qualité, ce qui confirme la conclusion de ma note d’avril.</p>
     <p><strong>Regard critique :</strong> ce communiqué vient d’un éditeur de solutions de livraison logicielle, qui a intérêt à ce sujet.</p>
-    <p><strong>Mon avis :</strong> <span class="todo">[ton analyse personnelle]</span></p>
   </div>
 
   <div class="panel">
@@ -332,8 +323,6 @@
     <p class="meta">PR Newswire · novembre 2026 · <a href="https://www.prnewswire.com/news-releases/une-nouvelle-enquete-revele-une-crise-liee-a-l-aloneware---le-developpement-isole-de-lia-menace-la-stabilite-des-entreprises-et-augmente-les-couts-de-maintenance-302949008.html">lire l’article</a></p>
     <p>L’enquête affirme que le développement isolé de logiciels avec l’IA menace la stabilité des entreprises, détourne les budgets d’innovation stratégique et augmente les coûts de maintenance.</p>
     <p><strong>Lien avec ma problématique :</strong> elle rejoint le risque de dette technique que j’avais relevé dans l’article d’ALM Corp : du code produit vite mais difficile à maintenir.</p>
-    <p><span class="todo">[Lis l’article complet pour préciser la définition de l’aloneware et l’auteur de l’enquête.]</span></p>
-    <p><strong>Mon avis :</strong> <span class="todo">[ton analyse personnelle]</span></p>
   </div>
 
   <div class="panel">
@@ -341,16 +330,13 @@
     <p class="meta">Archimag · 24 novembre 2026 · <a href="https://www.archimag.com/demat-cloud/2026/11/24/agents-ia-vibe-coding-sage-imagine-logiciel-demain">lire l’article</a></p>
     <p>L’article présente la vision de l’éditeur Sage : une réinvention du logiciel grâce aux agents IA et au vibe coding, c’est-à-dire le développement de logiciels soutenu par des IA génératives.</p>
     <p><strong>Lien avec ma problématique :</strong> le métier évolue vers le pilotage d’agents et la description du besoin, en plus de l’écriture du code.</p>
-    <p><span class="todo">[Lis l’article complet pour ajouter 2 ou 3 faits précis.]</span></p>
-    <p><strong>Mon avis :</strong> <span class="todo">[ton analyse personnelle]</span></p>
   </div>
 
   <div class="panel">
     <h3>Avec l’IA, les entreprises vont-elles recommencer à développer leurs logiciels ?</h3>
     <p class="meta">ITforBusiness · relevé le 25 novembre 2026 · <a href="https://www.itforbusiness.fr/acheter-ou-developper-logiciel-ia-110299">lire l’article</a></p>
     <p>En abaissant le coût du développement, l’IA redonne aux directions informatiques le choix entre acheter et développer un logiciel, et une précieuse option de sortie.</p>
-    <p><strong>Lien avec ma problématique :</strong> si développer coûte moins cher, les entreprises peuvent développer davantage en interne. <span class="todo">[Précise après lecture ce que cela change pour les développeurs.]</span></p>
-    <p><strong>Mon avis :</strong> <span class="todo">[ton analyse personnelle]</span></p>
+    <p><strong>Lien avec ma problématique :</strong> si développer coûte moins cher, les entreprises peuvent développer davantage en interne.</p>
   </div>
 </section>
 
